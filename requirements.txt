@@ -1,0 +1,25 @@
+# ---- backend ----
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.36
+pydantic[email]==2.10.4
+python-dotenv==1.0.1
+PyJWT==2.10.1
+bcrypt==4.2.1
+python-multipart==0.0.20
+# ---- RAG / AI ----
+langchain-core>=0.3,<0.4
+langchain-text-splitters>=0.3,<0.4
+chromadb>=0.5.20,<0.6
+sentence-transformers>=3.0,<4
+transformers>=4.44,<5
+torch>=2.2
+huggingface_hub>=0.25
+pypdf>=5.0
+python-docx>=1.1
+# ---- frontend ----
+streamlit==1.41.1
+httpx==0.28.1
+pandas>=2.0
+# ---- tests ----
+pytest==8.3.4

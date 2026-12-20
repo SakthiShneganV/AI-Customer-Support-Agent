@@ -1,0 +1,9 @@
+.venv/
+.venv*/
+*.log
+*.out
+.env
+*.db
+__pycache__/
+.pytest_cache/
+data/vectorstore/
